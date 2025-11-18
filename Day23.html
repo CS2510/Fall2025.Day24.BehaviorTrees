@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>Galaxy Guardians Space Shooter Game</title>
+    <style>
+        *{
+            margin: 0;
+            overflow: hidden;
+        }
+    </style>
+
+</head>
+
+<body>
+    <canvas id="canv"></canvas>
+    
+    <!-- Engine-specific Code -->
+    <script src="./engine/Vector2.js"></script>
+    <script src="./engine/Scene.js"></script>
+    <script src="./engine/GameObject.js"></script>
+    <script src="./engine/Component.js"></script>
+    <script src="./engine/Input.js"></script>
+    <script src="./engine/Engine.js"></script>
+    <script src="./engine/Time.js"></script>
+    <script src="./engine/Collisions.js"></script>
+    <script src="./engine/CameraGameObject.js"></script>
+    <script src="./engine/SceneManager.js"></script>
+
+
+    <script src="./engine/components/Transform.js"></script>
+    <script src="./engine/components/Polygon.js"></script>
+    <script src="./engine/components/Collider.js"></script>
+    <script src="./engine/components/RigidBody.js"></script>
+    <script src="./engine/components/Text.js"></script>
+    <script src="./engine/components/Camera.js"></script>
+
+    <!-- Game-specific Code -->
+    <script src="./game/scenes/MainScene.js"></script>
+    <script src="./game/scenes/StartScene.js"></script>
+
+    <script src="./game/prefabs/EnemyGameObject.js"></script>
+    <script src="./game/prefabs/PlayerGameObject.js"></script>
+    <script src="./game/prefabs/LaserGameObject.js"></script>
+    <script src="./game/prefabs/ScoreGameObject.js"></script>
+    <script src="./game/prefabs/MainControllerGameObject.js"></script>
+    <script src="./game/prefabs/StarGameObject.js"></script>
+    <script src="./game/prefabs/HighScoreGameObject.js"></script>
+    <script src="./game/prefabs/EnemyCountGameObject.js"></script>
+    <script src="./game/prefabs/EnemyLaserGameObject.js"></script>
+    
+    <script src="./game/components/EnemyController.js"></script>
+    <script src="./game/components/PlayerController.js"></script>
+    <script src="./game/components/LaserController.js"></script>
+    <script src="./game/components/ScoreController.js"></script>
+    <script src="./game/components/MainController.js"></script>
+    <script src="./game/components/StarController.js"></script>
+    <script src="./game/components/StartSceneController.js"></script>
+    <script src="./game/components/ButtonController.js"></script>
+    <script src="./game/components/HighScoreTextController.js"></script>
+    <script src="./game/components/EnemyCountController.js"></script>
+    <script src="./game/components/EnemyLaserController.js"></script>
+
+    <script src="./game/GameProperties.js"></script>
+    <script src="./game/GameAssets.js"></script>
+    <script src="./game/GameGlobals.js"></script>
+    
+    
+    <script>
+        SceneManager.loadScene(new MainScene())
+        Engine.start(new GameProperties())
+    </script>
+</body>
+
+</html>
